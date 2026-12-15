@@ -1,0 +1,109 @@
+.uh-page {
+  min-height: 100vh;
+  padding: 20px 24px 40px;
+  color: #1f2340;
+  background: #f5f4ff;
+}
+
+.uh-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1000px;
+  margin: 0 auto 12px;
+}
+
+.uh-header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.uh-logout {
+  padding: 8px 16px;
+  font-weight: 600;
+  color: #6d4aff;
+  background: #fff;
+  border: 1px solid #6d4aff;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.uh-note {
+  max-width: 1000px;
+  margin: 0 auto 16px;
+  padding: 10px 14px;
+  font-size: 0.88rem;
+  color: #3730a3;
+  background: #eef2ff;
+  border-radius: 10px;
+}
+
+.uh-tools {
+  display: flex;
+  gap: 12px;
+  max-width: 1000px;
+  margin: 0 auto 20px;
+}
+
+.uh-tools input,
+.uh-tools select {
+  height: 44px;
+  padding: 0 12px;
+  font-size: 1rem;
+  background: #fff;
+  border: 1px solid #dcdcf0;
+  border-radius: 10px;
+}
+
+.uh-tools input {
+  flex: 1;
+  min-width: 0;
+}
+
+.uh-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.uh-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px;
+  background: #fff;
+  border: 1px solid #dcdcf0;
+  border-radius: 14px;
+}
+
+.uh-card h3 {
+  margin: 4px 0 0;
+  font-size: 1rem;
+}
+
+.uh-img {
+  display: grid;
+  place-items: center;
+  height: 120px;
+  font-size: 3rem;
+  background: linear-gradient(135deg, #ece8ff, #e0ecff);
+  border-radius: 10px;
+}
+
+.uh-cat {
+  font-size: 0.8rem;
+  color: #6b7088;
+}
+
+.uh-empty {
+  text-align: center;
+  color: #6b7088;
+}
+
+@media (max-width: 520px) {
+  .uh-tools {
+    flex-direction: column;
+  }
+}
